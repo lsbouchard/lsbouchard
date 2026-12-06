@@ -11,10 +11,11 @@ The GitHub profile overview only shows a small subset of repositories.
 [github.com/lsbouchard?tab=repositories](https://github.com/lsbouchard?tab=repositories)
 
 <!-- AUTO-REPOS:START -->
-Currently indexed public repositories: **14**
+Currently indexed public repositories: **15**
 
 ### Research And Code
 
+- [SymmPINN](https://github.com/lsbouchard/SymmPINN) - Public research/code repository. `Python`.
 - [HetDielectric](https://github.com/lsbouchard/HetDielectric) - Nonlocal electromagnetic response from microstructural fluctuations `Python`.
 - [PwaveLabquakeForecasting](https://github.com/lsbouchard/PwaveLabquakeForecasting) - Public research/code repository. `C++`.
 - [DDevol](https://github.com/lsbouchard/DDevol) - Public research/code repository. `C`.
